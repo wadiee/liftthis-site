@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · Lift This</title>
+<meta name="description" content="Help with Lift This: how progression works, moving your data, and how to get in touch.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./">Lift This</a>
+  <nav><a href="support.html" aria-current="page">Support</a><a href="privacy.html">Privacy</a></nav>
+</header>
+<main>
+  <h1>Support</h1>
+
+  <section class="contact">
+    <h2>Get in touch</h2>
+    <p>Questions, bugs or ideas: <a href="https://github.com/wadiee/liftthis-site/issues/new">open an issue on GitHub</a> (a free GitHub account is needed).</p>
+    <p class="small">Please include your iPhone model, iOS version and the app version (bottom of Settings). Lift This never sends anything on its own, so screenshots help a lot.</p>
+  </section>
+
+  <h2>Common questions</h2>
+
+  <details>
+    <summary>How does Lift This choose my next weight?</summary>
+    <p>After each workout it looks at every set you did and how hard it felt ("How hard?": Easy, 2 left, 1 left, Max).</p>
+    <ul>
+      <li>All sets hit with reps to spare → the weight goes up by that lift's step (for example +5 lb or +2.5 kg).</li>
+      <li>All sets hit but at max effort → same weight, to consolidate.</li>
+      <li>Reps missed → same weight next time.</li>
+      <li>Missed at the same weight twice in a row → it suggests a lighter reset. You always decide.</li>
+      <li>Pain reported → the weight never goes up next time.</li>
+    </ul>
+    <p>You can accept, adjust or keep any suggestion.</p>
+  </details>
+
+  <details>
+    <summary>Why didn't my weight go up?</summary>
+    <p>The most common reason is that no effort was picked for the sets. Without it Lift This can't tell an easy set from a grind, so it holds the weight. Pick how hard each set felt and it will progress.</p>
+  </details>
+
+  <details>
+    <summary>I ran out of time. Will skipping sets hurt my progress?</summary>
+    <p>No. Skipped sets count as "not attempted", not as misses. Lift This judges only the sets you did, and a lift you skipped entirely doesn't count at all.</p>
+  </details>
+
+  <details>
+    <summary>Can I bring my history from another app or a spreadsheet?</summary>
+    <p>Yes. Settings → Import workout data reads exports from Strong and Hevy, Lift This's own CSV and JSON backups, and most personal spreadsheets (.xlsx or .csv) with Date, Exercise, Weight and Reps columns. Duplicates are skipped, so importing twice is safe.</p>
+  </details>
+
+  <details>
+    <summary>How do I move my data to a new phone?</summary>
+    <p>Your data is in your normal iPhone backup, so restoring a backup brings it along. You can also tap Settings → Export workout data, save the file, and use Import workout data on the new phone.</p>
+  </details>
+
+  <details>
+    <summary>Does Lift This work offline? Do I need an account?</summary>
+    <p>It works fully offline and there is no account. Everything stays on your phone. See the <a href="privacy.html">Privacy Policy</a>.</p>
+  </details>
+
+  <details>
+    <summary>kg or lb?</summary>
+    <p>Either. Switch in Settings at any time; every weight in the app, including your history, is shown in the unit you pick.</p>
+  </details>
+
+  <details>
+    <summary>What do tips unlock?</summary>
+    <p>Nothing. Every feature is free. Tips are an optional way to support development.</p>
+  </details>
+</main>
+<footer>© 2026 Lift This</footer>
+</body>
+</html>
