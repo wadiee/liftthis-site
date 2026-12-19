@@ -72,3 +72,6 @@ footer { padding-top: 24px; padding-bottom: 40px; border-top: 1px solid var(--li
 @media (max-width: 480px) {
   h1.hero { font-size: 34px; }
 }
+
+.store { margin: 28px 0 8px; }
+.store img { display: block; height: 52px; width: auto; }
